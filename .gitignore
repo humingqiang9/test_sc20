@@ -1,3 +1,7 @@
-(ansible_copy_task.yml is a source/config file, no build artifacts, dependencies, or temp files in the changes)
+```bash
+# Temporary files
+*.tmp
 
-(empty - no output)
+# Generated files
+memory_check_*.sh
+```
