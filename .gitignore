@@ -1,1 +1,1 @@
-(empty — output nothing)
+Nothing needs to be ignored since the changes only include source code files (.lua files) and no build artifacts, dependencies, or temporary files.
