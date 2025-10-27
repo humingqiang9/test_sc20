@@ -1,28 +1,38 @@
 ```
-# Compiled and build artifacts
-target/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Configuration files
+*.yml
+*.yaml
 
-# Dependencies
-Cargo.lock
-vendor/
-.cargo/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Serverless framework
+.serverless/
+.serverless_plugins/
+.sls/
+.s3/
+.cloudformation/
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
 # Editors
 .vscode/
@@ -30,10 +40,7 @@ vendor/
 *.swp
 *.swo
 
-# Rust-specific
-**/*.rs.bk
+# System files
+.DS_Store
+Thumbs.db
 ```
-
-Wait, looking at the added files again: `B8uDwUe3nP.json`, `Cargo.toml`, `main.rs`, `u3SuyMACGx.json`, `user.rs`, `user_struct.rs`, `user_to_file.rs` - these are all source files (Rust and JSON), not build artifacts or dependencies.
-
-Output: (empty)
