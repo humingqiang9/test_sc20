@@ -3,12 +3,12 @@
 *.o
 *.obj
 *.out
-max_finder
 
-# Environment
-.env
-.env.local
-*.env.*
+# Dependencies
+lib/
+*.so
+*.a
+*.dll
 
 # Logs and temp files
 *.log
@@ -19,7 +19,9 @@ max_finder
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Crystal specific
+.crystal/
+.libs/
+spec/
+coverage/
 ```
