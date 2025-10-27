@@ -1,11 +1,5 @@
 ```
-# Shell script backups and temp files
-*.sh~
-*.bak
-*.tmp
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Configuration files
+*.yaml
+*.yml
 ```
