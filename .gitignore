@@ -1,1 +1,18 @@
-Nothing should be ignored based on the provided file changes. The added file `mergeLists.hs` is a source code file (Haskell) and should be tracked in version control.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
