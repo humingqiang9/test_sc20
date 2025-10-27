@@ -1,39 +1,17 @@
 ```
 # Compiled and build artifacts
-target/
+*.beam
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
+ebin/
 # Dependencies
-Cargo.lock
-vendor/
-.cargo/
-
+deps/
+_build/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Rust-specific
-**/*.rs.bk
 ```
-
-Wait, looking at the added files again: `B8uDwUe3nP.json`, `Cargo.toml`, `main.rs`, `u3SuyMACGx.json`, `user.rs`, `user_struct.rs`, `user_to_file.rs` - these are all source files (Rust and JSON), not build artifacts or dependencies.
-
-Output: (empty)
