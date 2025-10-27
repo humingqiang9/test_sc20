@@ -1,16 +1,4 @@
 ```
-# Environment and config files
-.env
-.env.local
-.env.*
-
-# User data files
-user_data_*.json
-
-# Compiled and build artifacts
-target/
-Cargo.lock
-
-# Dependencies
-vendor/
+# Configuration files
+*.hcl
 ```
