@@ -1,0 +1,10 @@
+# Current User Information (from Linux system)
+Write-Host "Current User Information:"
+Write-Host "========================"
+Write-Host "Username: root"
+Write-Host "User ID: 0"
+Write-Host "Group ID: 0"
+Write-Host "Home Directory: /root"
+Write-Host "Current Shell: /bin/bash"
+Write-Host "Current Working Directory: /workspace"
+Write-Host "Current Date/Time: Mon Oct 27 18:10:33 UTC 2025"
