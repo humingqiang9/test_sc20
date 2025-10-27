@@ -1,23 +1,18 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.hi
+*.chi
+*.chs
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+*.cabal.project.local
+cabal.project.local~
 
 # Logs and temp files
 *.log
@@ -27,61 +22,31 @@ venv/
 # Editors
 .vscode/
 .idea/
+*.swp
+*~
 
-# Distribution / build directories
-dist/
-build/
-target/
-*.tar.gz
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-env/
-.venv/
-venv/
-ENV/
-env.bak/
-venv.bak/
-.pytest_cache/
-.mypy_cache/
-.coverage
+# Haskell-specific
+.hie
+*.dyn_o
+*.dyn_hi
+*.eventlog
+*.prof
+*.v1hi
+*.v2hi
+*.v3hi
+*.v4hi
+*.vchi
+*.vhi
+*.vhi-boot
+*.dyn_o-boot
+*.dyn_hi-boot
+*.hi-boot
+*.chi-boot
+*.chs.h
+*.hsc.h
+*.gcov
+*.lcov
+coverage/
 htmlcov/
-
-# Node.js specific
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-
-# System files
-.DS_Store
-Thumbs.db
+.coverage
 ```
