@@ -1,16 +1,41 @@
-```
-# Environment and config files
-.env
-.env.local
-.env.*
-
-# User data files
-user_data_*.json
-
+```rust
 # Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 target/
-Cargo.lock
 
 # Dependencies
+Cargo.lock
 vendor/
+.cargo/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Rust-specific
+**/target/
+Cargo.lock
 ```
