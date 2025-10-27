@@ -1,0 +1,33 @@
+# Application Configuration
+title = "My Application Configuration"
+
+[server]
+host = "localhost"
+port = 8080
+debug = true
+max_connections = 100
+
+[database]
+name = "myapp_db"
+host = "localhost"
+port = 5432
+username = "admin"
+password = "secret"
+ssl_enabled = false
+
+[logging]
+level = "info"
+file = "app.log"
+max_size = "10MB"
+max_backups = 5
+
+[features]
+enable_cache = true
+cache_ttl = 3600
+rate_limiting = true
+max_requests_per_minute = 100
+
+[authentication]
+jwt_secret = "your-jwt-secret-key"
+token_expiry = 3600
+refresh_token_expiry = 86400
