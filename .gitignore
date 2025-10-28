@@ -1,4 +1,25 @@
 ```
-# SQL query files
-*.sql
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.exe
+*.out
+# Dependencies
+.dune/
+.opam/
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# Logs and temp files
+*.log
+*.tmp
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
 ```
