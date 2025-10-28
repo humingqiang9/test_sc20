@@ -1,1 +1,41 @@
-Nothing to output - the change list contains only a source code file (.swift) and no build artifacts, dependencies, or temp files that need to be ignored.
+```julia
+# Julia-specific ignores
+*.jl.bak
+*.jl~
+*.jl.save
+*.jl.swp
+*.jl.swo
+
+# Compiled files
+*.ji
+*.o
+*.so
+*.dylib
+*.dll
+
+# Build artifacts
+build/
+dist/
+lib/
+deps/
+scratchspaces/
+
+# Environment
+.julia/
+.JuliaFormatter.toml.bak
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+```
