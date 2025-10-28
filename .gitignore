@@ -1,3 +1,4 @@
-(linear_regression_model.py is a source file, so no .gitignore rules needed)
-
-(empty - output nothing)
+```
+# PowerShell session files
+*.ps1
+```
