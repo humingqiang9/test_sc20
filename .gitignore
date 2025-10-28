@@ -1,3 +1,12 @@
-(todo_list_12345.md is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```yaml
+# YAML files that might be auto-generated
+*.yaml
+*.yml
 
-(empty — output nothing)
+# Kubernetes/Deployment related
+*.yaml
+!*.yaml  # Keep yaml files unless specifically ignored below
+
+# Temporarily ignore the specific generated files
+zuCzTZdeokHt.yaml
+```
