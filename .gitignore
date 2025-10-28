@@ -1,3 +1,7 @@
-```
-*.mk
+```yaml
+# Configuration and deployment files
+*.yml
+*.yaml
+
+# Preserve any existing rules
 ```
