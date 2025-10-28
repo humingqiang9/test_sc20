@@ -1,1 +1,4 @@
-Nothing should be ignored since the only added file is a Haskell source file (.hs) which is source code and should be tracked in version control.
+```
+# Generated from file changes
+*.thrift
+```
