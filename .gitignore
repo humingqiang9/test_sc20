@@ -1,1 +1,1 @@
-Nothing should be ignored since the only added file is a Haskell source file (.hs) which is source code and should be tracked in version control.
+Nothing to output - the added files are Ruby source files (.rb) which are source code and should not be ignored.
