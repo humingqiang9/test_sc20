@@ -1,15 +1,4 @@
 ```
-# PowerShell and shell script artifacts
-*.ps1~
-*.sh~
-*.tmp
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.class
 ```
