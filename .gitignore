@@ -1,15 +1,1 @@
-```
-# PowerShell and shell script artifacts
-*.ps1~
-*.sh~
-*.tmp
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment files
-.env
-.env.local
-*.env.*
-```
+Nothing should be ignored based on the provided changes. The added file 'ila724zo2n.py' is a Python source file that should be tracked in the repository. No build artifacts, dependencies, or temporary files are present in the changes.
