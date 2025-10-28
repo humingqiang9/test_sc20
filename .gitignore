@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'LoginForm.vue' is a source code file that should be tracked in version control.
+Nothing should be ignored in this case, as only a Solidity source file (.sol) was added without any build artifacts, dependencies, or temporary files.
