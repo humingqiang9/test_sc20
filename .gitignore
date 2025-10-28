@@ -1,16 +1,25 @@
 ```
 # Compiled and build artifacts
+*.asm
 *.o
 *.obj
 *.out
+build/
+dist/
 
 # Dependencies
-vendor/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -20,13 +29,19 @@ vendor/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Archives
+# Compression
 *.zip
 *.gz
 *.tar
