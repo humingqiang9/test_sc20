@@ -1,4 +1,35 @@
 ```
-# Database dump files
-*.sql
+# System files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# PowerShell session files
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store?
+ehthumbs.db
+Icon?
+Thumbs.db
 ```
