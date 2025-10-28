@@ -1,17 +1,1 @@
-```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-ebin/
-# Dependencies
-deps/
-_build/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
-```
+Nothing should be ignored based on the provided file changes. The added file `pymongo_insert_6wqnukpz.py` is a Python source file that should be tracked in version control.
