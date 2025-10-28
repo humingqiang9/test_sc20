@@ -1,18 +1,28 @@
 ```
-# Compiled and build artifacts
-*.js
+# Kubernetes/YAML related build artifacts (if any generated)
+*.yaml.swp
+*.yml.swp
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Logs
+*.log
+
+# Backup/diff files
+*~
+*.bak
+*.backup
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
