@@ -1,28 +1,5 @@
 ```
-# Generated/compiled files
-*.ts.map
-*.js
-*.js.map
-dist/
-build/
-
-# Dependencies
-node_modules/
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
+# Configuration files
+*.yml
+*.yaml
 ```
