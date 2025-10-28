@@ -1,4 +1,74 @@
 ```
-# Compiled and build artifacts
-*.ex
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
+
+# Dependencies
+node_modules/
+deps/
+
+# Build directories
+build/
+dist/
+target/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+
+# Node.js (if applicable)
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Java (if applicable)
+*.class
+*.jar
+*.war
+*.ear
+*.war
+*.ear
+*.hprof
+*.pid
+*.log
+*.cache
+*.lock
+*.tmp
+*.temp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
 ```
