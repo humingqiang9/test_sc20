@@ -1,1 +1,14 @@
-(empty)
+```
+# Backup files
+backup_*
+
+# Shell scripts (if they contain sensitive info)
+*.sh
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```
