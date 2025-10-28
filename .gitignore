@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file 'k6pqdE2W2n.lua' is a source code file (.lua extension) which should not be ignored according to rule #7, and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# CI/CD
+.github/
+```
