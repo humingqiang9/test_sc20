@@ -1,3 +1,15 @@
-(ansible_copy_task.yml is a source/config file, no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-(empty - no output)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
