@@ -1,12 +1,24 @@
-```bash
-# Temporary shell scripts
-*.sh.swp
-*.sh~
-*.tmp
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
 
-# Generated memory check scripts
-memory_check_*.sh
+# Dependencies
+ebin/
+deps/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
