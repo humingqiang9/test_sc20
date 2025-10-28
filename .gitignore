@@ -1,7 +1,24 @@
-```yaml
-# Configuration and deployment files
-*.yml
-*.yaml
+```
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
 
-# Preserve any existing rules
+# Dependencies
+.zig-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
