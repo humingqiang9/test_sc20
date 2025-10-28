@@ -1,1 +1,16 @@
-Nothing should be ignored based on the provided file changes. The added file `form_handler_83h2k9d.php` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.asm
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
