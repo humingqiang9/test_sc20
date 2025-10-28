@@ -1,1 +1,25 @@
-(empty)
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.out
+
+# Dependencies
+cpan/
+lib/
+blib/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
