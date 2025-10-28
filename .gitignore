@@ -1,3 +1,28 @@
-(todo_list_12345.md is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+target/
 
-(empty — output nothing)
+# Dependencies
+Cargo.lock
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Rust-specific
+**/*.rs.bk
+$CARGO_HOME/
+```
