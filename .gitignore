@@ -1,28 +1,17 @@
 ```
-# Kubernetes/YAML related build artifacts (if any generated)
-*.yaml.swp
-*.yml.swp
+# PowerShell files
+*.ps1
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Backup/diff files
-*~
-*.bak
-*.backup
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```
