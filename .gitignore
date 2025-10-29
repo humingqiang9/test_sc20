@@ -1,23 +1,9 @@
 ```
-# Compiled and build artifacts
-*.rs.bk
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-# Dependencies
-target/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Environment
+# Configuration files
+*.ini
+
+# Environment files
 .env
 .env.local
-.env.*
-# Editors
-.vscode/
-.idea/
+*.env.*
 ```
