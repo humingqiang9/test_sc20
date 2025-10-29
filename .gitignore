@@ -1,3 +1,45 @@
-(ansible_task_copy_file.yaml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```rust
+# Compiled and build artifacts
+*.rs.bk
+*.rlib
+*.so
+*.dylib
+*.dll
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.out
 
-(empty - output nothing)
+# Dependencies
+target/
+vendor/
+.cargo/
+.cargo-lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Rust-specific
+Cargo.lock
+```
