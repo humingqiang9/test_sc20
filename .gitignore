@@ -1,4 +1,9 @@
 ```
-# Database dump files
-*.sql
+# Environment files
+*.env
+*.env.*
+.env.local
+
+# Configuration files (auto-generated)
+config_*.toml
 ```
