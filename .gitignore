@@ -1,24 +1,8 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
+# Configuration and XML files
+*.xml
 
-# Dependencies
-ebin/
-deps/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Temporary and generated config files
+app-config.xml
+zfwAw3MS3PDh.xml
 ```
