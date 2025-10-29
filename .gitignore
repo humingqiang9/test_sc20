@@ -1,17 +1,25 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
+# Build system
+Makefile_cpp_project_random
+
+# Compiled and build artifacts
 *.o
 *.obj
-*.a
-*.lib
-*.so
+*.out
+*.exe
 *.dll
-*.dylib
+*.so
+*.a
 
 # Dependencies
-.zig-cache/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+*.pyc
+*.pyo
 
 # Logs and temp files
 *.log
@@ -21,4 +29,8 @@ zig-out/
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
