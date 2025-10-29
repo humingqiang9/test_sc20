@@ -1,1 +1,9 @@
-Nothing to ignore - only source code file (HelloWorld.java) was added.
+```
+# Protobuf generated files
+*.pb.go
+*.pb.java
+*.pb.py
+*.pb.cc
+*.pb.h
+gen/
+```
