@@ -1,20 +1,24 @@
 ```
-# Docker-related
-Dockerfile*
+# Compiled files
+*.pp
 
-# Environment files
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment
 .env
 .env.local
 .env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # Dependencies
 node_modules/
@@ -28,20 +32,9 @@ build/
 target/
 .gradle/
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
 
 # Coverage
 coverage/
