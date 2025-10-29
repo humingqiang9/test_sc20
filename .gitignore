@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a source code file (Car.php) which should not be ignored.
+Nothing needs to be added to .gitignore for this change list. The file `find_emails.pl` is a Perl source code file and should be tracked in version control.
