@@ -1,21 +1,45 @@
 ```
-# Temporary files
+# Erlang/OTP build artifacts
+*.beam
+*.app
+ebin/
+_build/
+deps/
+
+# Common build artifacts
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+
+# Dependencies
+rebar3/
+.erlang.cookie
+
+# Logs and temp files
+*.log
 *.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Configuration files (if they follow common patterns)
-*.toml
 ```
