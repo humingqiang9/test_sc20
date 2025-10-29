@@ -1,1 +1,4 @@
-Nothing to ignore - the added file 'email_finder.pl' is a source code file (.pl extension indicates Perl script) and no build artifacts, dependencies, or temporary files were detected in the changes.
+```
+node_modules/
+package-lock.json
+```
