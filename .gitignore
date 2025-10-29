@@ -1,7 +1,25 @@
-```bash
-# Temporary files
+```
+# Compiled files
+*.beam
+*.o
+*.obj
+
+# Dependencies
+ebin/
+deps/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
 *.tmp
 
-# Generated files
-memory_check_*.sh
+# Environment
+.env
+.env.local
+*.env.*
 ```
