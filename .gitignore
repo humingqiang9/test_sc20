@@ -1,1 +1,56 @@
-Nothing should be ignored in this case, as the only added file is a source code file (.ex - Elixir module) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled and build artifacts
+*.vcd
+*.vvp
+*.bin
+*.out
+*.obj
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies
+*.lib
+*.so
+*.dylib
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Simulation and synthesis tools
+*.fst
+*.ghw
+*.vcd
+*.vpd
+*.dsn
+xsim.dir/
+*.log
+*.jou
+*.pb
+*.d
+*.cache
+*.run
+*.str
+*.sdf
+*.sdc
+*.sdf
+*.spef
+*.vcs
+*.vdb
+*.cmd
+*.history
+*.backup
+*.bak
+*.autosave
+```
