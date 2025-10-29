@@ -1,18 +1,9 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+# Configuration files (if they contain sensitive data)
+*.ini
 ```
