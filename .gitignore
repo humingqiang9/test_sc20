@@ -1,1 +1,52 @@
-Nothing should be ignored based on the provided file changes. The added file 'e41b276dcc.f90' is a source code file (.f90 extension indicates Fortran source code) and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# MyPy cache
+.mypy_cache/
+.pytest_cache/
+
+# Distribution / packaging
+.Python
+*.so
+.libs
+*.tar.gz
+*.egg-info/
+dist/
+build/
+*.egg
+```
