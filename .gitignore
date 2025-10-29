@@ -1,71 +1,44 @@
 ```
-# Generated from file changes
-# Thrift generated files
-*.thrift.g
-*.thrift.cpp
-*.thrift.h
-*.thrift.js
-*.thrift.py
-*.thrift.rb
-*.thrift.java
-*.thrift.php
-*.thrift.go
-*.thrift.c
-*.thrift.cs
-*.thrift.perl
-*.thrift.d
-*.thrift.js
-*.thrift.st
-*.thrift.erl
-*.thrift.swift
-*.thrift.ml
-*.thrift.rs
-*.thrift.ts
-*.thrift.lua
-*.thrift.coffee
-*.thrift.pony
-*.thrift.dart
-*.thrift.ex
-*.thrift.exs
-*.thrift.fs
-*.thrift.fsx
-*.thrift.idr
-*.thrift.lean
-*.thrift.purs
-*.thrift.s
-*.thrift.scala
-*.thrift.sc
-*.thrift.vb
-*.thrift.v
-*.thrift.vhdl
-*.thrift.x
-*.thrift.y
-*.thrift.l
-*.thrift.yacc
-*.thrift.lex
-*.thrift.yy
-*.thrift.ll
-*.thrift.bc
-*.thrift.o
-*.thrift.obj
-*.thrift.dll
-*.thrift.so
-*.thrift.a
-*.thrift.lib
-*.thrift.exe
-*.thrift.out
-*.thrift.class
-*.thrift.jar
-*.thrift.war
-*.thrift.ear
-*.thrift.zip
-*.thrift.tar
-*.thrift.gz
-*.thrift.bz2
-*.thrift.xz
-*.thrift.7z
-*.thrift.rar
-*.thrift.svn
-*.thrift.git
-*.thrift~
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+pip-tools/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# System files
+.DS_Store
+Thumbs.db
 ```
