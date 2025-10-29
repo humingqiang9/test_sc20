@@ -1,26 +1,17 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
 # Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
 
-# Backup files
-*~
-.#*
-*.bak
-*.backup
+# Editors
+.vscode/
+.idea/
 
-# OS generated files
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
+# Original rules preserved
+*.log
 ```
