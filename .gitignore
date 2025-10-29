@@ -1,5 +1,15 @@
-(user_interface_abc123.ts is a source code file, so no .gitignore rules needed)
-
-```ts
-
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.fls
+*.out
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
