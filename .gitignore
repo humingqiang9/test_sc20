@@ -1,3 +1,19 @@
-(todo_list_12345.md is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
-
-(empty — output nothing)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Dependencies
+vendor/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+```
