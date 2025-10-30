@@ -1,22 +1,4 @@
 ```
-# Build artifacts
-zig-cache/
-zig-out/
-*.o
-*.obj
-*.exe
-*.out
-
-# Dependencies
-.zig-cache/
-deps/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+# Compiled and build artifacts
+*.r
 ```
