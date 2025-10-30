@@ -1,24 +1,8 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.out
+# Dependency directories
+zig-install/
+zig-linux-x86_64-0.13.0/
 
-# Dependencies
-matlab/
-*.mat
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Compressed files
+*.tar.xz
 ```
