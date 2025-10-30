@@ -1,3 +1,32 @@
-(copy_file_task.yml is a YAML configuration file, which is source/config file, so no need to add to .gitignore)
+```
+# Dependencies
+node_modules/
 
-(empty)
+# Environment
+.env
+.env.local
+.env.*
+
+# Package manager
+package-lock.json
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python (in case of mixed project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+```
