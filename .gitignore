@@ -1,6 +1,1 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.pp
-```
+Nothing should be ignored based on the provided file changes. The added files are source code files (.py and .ps1) which should be tracked in version control.
