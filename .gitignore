@@ -1,5 +1,4 @@
 ```
-# Project-specific files
-*.ads
-*.adb
+# CI/CD
+.github/workflows/
 ```
