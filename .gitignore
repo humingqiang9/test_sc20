@@ -1,21 +1,4 @@
 ```
-# Dart tooling
-.dart_tool/
-
-# Dependencies
-pubspec.lock
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# Thrift generated files
+*.thrift
 ```
