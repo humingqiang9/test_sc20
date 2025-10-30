@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added files ('4vgkm56u.py', 'vhcgfg3j.py') are Python source files, which should not be ignored according to rule #7. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
+```
+# GraphQL files
+*.graphql
+```
