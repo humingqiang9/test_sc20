@@ -1,0 +1,43 @@
+import psycopg2
+from psycopg2 import sql
+import os
+
+def connect_to_postgres():
+    """
+    Connect to PostgreSQL database using psycopg2
+    """
+    try:
+        # Connection parameters - you can modify these as needed
+        connection = psycopg2.connect(
+            host=os.getenv('DB_HOST', 'localhost'),
+            database=os.getenv('DB_NAME', 'your_database'),
+            user=os.getenv('DB_USER', 'your_username'),
+            password=os.getenv('DB_PASSWORD', 'your_password'),
+            port=os.getenv('DB_PORT', '5432')
+        )
+        
+        print("Successfully connected to PostgreSQL database!")
+        
+        # Create a cursor object
+        cursor = connection.cursor()
+        
+        # Execute a simple query to test the connection
+        cursor.execute('SELECT version();')
+        db_version = cursor.fetchone()
+        print(f"PostgreSQL database version: {db_version[0]}")
+        
+        # Close cursor and connection
+        cursor.close()
+        connection.close()
+        
+        print("PostgreSQL connection is closed.")
+        
+    except psycopg2.Error as e:
+        print(f"Error connecting to PostgreSQL: {e}")
+        
+        # Close connection if it was established
+        if 'connection' in locals():
+            connection.close()
+
+if __name__ == "__main__":
+    connect_to_postgres()
