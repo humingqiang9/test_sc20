@@ -1,0 +1,26 @@
+---
+- name: Update all servers
+  hosts: all
+  become: yes
+  tasks:
+    - name: Update package cache
+      package:
+        update_cache: yes
+      when: ansible_pkg_mgr in ['apt', 'yum', 'dnf', 'zypper']
+
+    - name: Upgrade all packages
+      package:
+        name: "*"
+        state: latest
+      when: ansible_pkg_mgr in ['apt', 'yum', 'dnf', 'zypper']
+
+    - name: Perform dist-upgrade (Debian/Ubuntu)
+      apt:
+        upgrade: dist
+      when: ansible_pkg_mgr == 'apt'
+
+    - name: Reboot server if required
+      reboot:
+        reboot_timeout: 300
+      when: ansible_pkg_mgr in ['apt', 'yum', 'dnf', 'zypper']
+      ignore_errors: yes
