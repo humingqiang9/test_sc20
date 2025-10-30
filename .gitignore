@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.ml
-```
+(data.service_abc123.ts is a source file, so no .gitignore content needed)
