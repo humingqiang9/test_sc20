@@ -1,5 +1,2 @@
-(button-style-7492.css is a source file, not a build artifact or temporary file, so no .gitignore rules are needed)
-
-```text
-
-```
+*.sh
+list_files_*.sh
