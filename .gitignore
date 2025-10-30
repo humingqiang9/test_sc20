@@ -1,28 +1,58 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
+# LaTeX auxiliary files
+*.aux
 *.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.bcf
+*.run.xml
+*.ist
+*.xwm
+*.xdv
+*.out.ps
+*.out.pdf
+
+# TeXstudio
+*.autosave
 *.tmp
-*.swp
 
-# Environment
-.env
-.env.local
-.env.*
+# AUCTeX
+*~/
+**/auto/
+*.backup
+*.synctex(busy)
 
-# Editors
-.vscode/
-.idea/
+# Texmaker
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.ist
+*.xdy
+
+# Kile
+*.nav
+*.snm
+*.vrb
+
+# TeXShop
+*.tex~
+*~
 ```
