@@ -1,1 +1,4 @@
-Nothing to ignore - the added file 'zkte0iuacl.py' is a source code file and should not be added to .gitignore.
+```
+# Compiled and build artifacts
+*.ex
+```
