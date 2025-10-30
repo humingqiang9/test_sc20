@@ -1,7 +1,1 @@
-```yaml
-# Configuration and deployment files
-*.yml
-*.yaml
-
-# Preserve any existing rules
-```
+Nothing should be ignored based on the provided file changes. The only added file is `RandomController.cs`, which appears to be a source code file that should be tracked in version control.
