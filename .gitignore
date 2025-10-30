@@ -1,18 +1,16 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-# Executables
-find_max
+*.cr
+
+# Dependencies
+julia-*/
+zig*/
+
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
 *.swp
-# Environment
-.env
-.env.local
-.env.*
+
 # Editors
 .vscode/
 .idea/
