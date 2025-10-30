@@ -1,35 +1,18 @@
 ```
-# System files
-Thumbs.db
-.DS_Store
+# Compiled and build artifacts
+*.pl~
 
-# Logs
+# Logs and temp files
+*.tmp
+*.swp
 *.log
 
-# Environment files
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
 *.env.*
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# PowerShell session files
-*.ps1xml
-*.psc1
-*.psd1
-*.psm1
-
-# Backup files
-*~
-*.bak
-*.backup
-
-# OS generated files
-.DS_Store?
-ehthumbs.db
-Icon?
-Thumbs.db
 ```
