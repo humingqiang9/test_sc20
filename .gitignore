@@ -1,4 +1,21 @@
 ```
 # Compiled and build artifacts
-*.fs
+*.pp
+
+# Dependencies
+# (No dependency directories detected in changes)
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
