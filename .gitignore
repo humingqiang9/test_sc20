@@ -1,5 +1,27 @@
-(user_interface_abc123.ts is a source code file, so no .gitignore rules needed)
+```
+# Text files that might be temporary or generated
+*.txt
 
-```ts
+# Ruby specific
+*.rb~
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*~
+\#*\#
 ```
