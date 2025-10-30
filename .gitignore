@@ -1,4 +1,5 @@
 ```
-# CI/CD
-.github/
+# Configuration files
+*.yml
+*.yaml
 ```
