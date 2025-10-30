@@ -1,42 +1,22 @@
-```
+```julia
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.ji
+*.o
+*.obj
+*.out
 
 # Dependencies
-.venv/
-venv/
-pip-tools/
+.julia/
+.julia_scratch/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyo
-*.pyd
-*.so
-*.egg-info/
-dist/
-build/
-*.egg
 
 # System files
 .DS_Store
