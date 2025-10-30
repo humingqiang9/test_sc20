@@ -1,12 +1,4 @@
-```bash
-# Temporary shell scripts
-*.sh.swp
-*.sh~
-*.tmp
-
-# Generated memory check scripts
-memory_check_*.sh
-
-# Logs
-*.log
+```
+# CI/CD
+.gitlab-ci.yml
 ```
