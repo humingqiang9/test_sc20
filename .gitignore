@@ -1,20 +1,44 @@
 ```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
-
 # Dependencies
-.julia/
-*.jl.cov
-*.jl.mem
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Logs and temp files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
+*~
 
-# Editors
-.jl_ls/
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Editor
+.vscode/
+.idea/
+*.swo
+*.swn
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
