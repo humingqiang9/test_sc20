@@ -1,1 +1,1 @@
-(data.service_abc123.ts is a source file, so no .gitignore content needed)
+Nothing to ignore - the change list contains only a source code file (.adb) without any build artifacts, dependencies, or temporary files.
