@@ -1,0 +1,151 @@
+<template>
+  <div class="login-form-container">
+    <form @submit.prevent="handleSubmit" class="login-form">
+      <h2>Вход в систему</h2>
+      
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input 
+          id="email"
+          v-model="email" 
+          type="email" 
+          placeholder="Введите ваш email" 
+          required 
+          class="form-input"
+        />
+      </div>
+      
+      <div class="form-group">
+        <label for="password">Пароль:</label>
+        <input 
+          id="password"
+          v-model="password" 
+          type="password" 
+          placeholder="Введите ваш пароль" 
+          required 
+          class="form-input"
+        />
+      </div>
+      
+      <div class="form-group">
+        <button type="submit" :disabled="loading" class="submit-btn">
+          {{ loading ? 'Вход...' : 'Войти' }}
+        </button>
+      </div>
+      
+      <div v-if="error" class="error-message">
+        {{ error }}
+      </div>
+    </form>
+  </div>
+</template>
+
+<script>
+export default {
+  name: 'LoginForm',
+  data() {
+    return {
+      email: '',
+      password: '',
+      loading: false,
+      error: ''
+    }
+  },
+  methods: {
+    async handleSubmit() {
+      this.loading = true;
+      this.error = '';
+      
+      try {
+        // В реальном приложении здесь будет вызов API для аутентификации
+        // await loginService.login(this.email, this.password);
+        
+        // Имитация асинхронного запроса
+        await new Promise(resolve => setTimeout(resolve, 1000));
+        
+        console.log('Login attempt with:', { email: this.email, password: this.password });
+        alert('Вход успешно выполнен! (это демо)');
+      } catch (err) {
+        this.error = 'Ошибка входа. Пожалуйста, проверьте данные и попробуйте снова.';
+      } finally {
+        this.loading = false;
+      }
+    }
+  }
+}
+</script>
+
+<style scoped>
+.login-form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.login-form {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background-color: #0069d9;
+}
+
+.submit-btn:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}
+
+.error-message {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  text-align: center;
+}
+</style>
