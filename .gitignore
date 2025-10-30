@@ -1,28 +1,43 @@
 ```
-# Terraform files
-*.tf
-*.tfstate
-*.tfvars
-.terraform/
+# Compiled and build artifacts
+*.pth
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# Temporary files
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
 
-# Backup files
-*~
-*.bak
-*.backup
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
 ```
