@@ -1,4 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-```
+Nothing should be ignored based on the provided file changes. The added file 'tju5IItOmj.f90' is a source code file (.f90 is a Fortran source file extension) and should not be added to .gitignore. Since there are no build artifacts, dependencies, or temporary files in the changes, no additional ignore rules are needed.
