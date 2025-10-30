@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added file 'model_i7oxhfdu.py' is a source code file that should be tracked in version control.
+```
+# GraphQL schema files are source code - don't ignore them
+# The added .graphql files appear to be source/schema files, not build artifacts
+# so they should be tracked in version control
+```
