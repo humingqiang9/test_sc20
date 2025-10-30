@@ -1,77 +1,44 @@
 ```
-# Compiled and build artifacts
-*.js.map
-*.js.gz
-*.js.br
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage and testing
-coverage/
-htmlcov/
-*.coverage
-.pytest_cache/
-.mypy_cache/
-
-# Distribution and build
-dist/
-build/
+# Dependencies
 target/
-*.egg-info/
+.cargo/
+Cargo.lock
 
-# Virtual environments
-venv/
-.venv/
-env/
-.ENV/
-
-# Node.js
-node_modules/
-
-# Python
+# Python artifacts
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
+env/
+venv/
+.venv/
+.venv*/
+.python-version
 
-# Compression files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Logs
+*.log
 
-# System files
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Testing
+.pytest_cache/
+.mypy_cache/
 ```
