@@ -1,53 +1,44 @@
 ```
-# PHP compiled files
-*.phpc
-*.php~
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Backup and swap files
-*.bak
-*.swp
-*.swo
-
-# Log files
-*.log
-
-# Temporary files
-*.tmp
-*~
-
-# Environment files
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
 *.env.*
 
-# IDE and editor files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
 .vscode/
 .idea/
-*.sublime-project
-*.sublime-workspace
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 
-# Cache directories
-.cache/
-__pycache__/
-*.pyc
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Build and distribution
-dist/
-build/
-target/
-*.min.js
-*.min.css
-
-# Dependencies
-node_modules/
-vendor/
-composer.lock
-
-# Compression archives
+# Compressed files
 *.zip
 *.gz
 *.tar
