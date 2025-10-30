@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for this change list. The added file `get_processes.ps1` is a PowerShell script file, which is source code and should not be ignored.
+```bash
+# Temporary shell scripts
+*.sh
+```
