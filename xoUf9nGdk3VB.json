@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 1200.00,
+    "category": "Electronics",
+    "description": "High-performance laptop for work and gaming"
+  },
+  {
+    "id": 2,
+    "name": "Smartphone",
+    "price": 800.00,
+    "category": "Electronics",
+    "description": "Latest model smartphone with advanced features"
+  },
+  {
+    "id": 3,
+    "name": "Coffee Mug",
+    "price": 15.00,
+    "category": "Kitchen",
+    "description": "Ceramic mug perfect for your morning coffee"
+  },
+  {
+    "id": 4,
+    "name": "Book",
+    "price": 25.00,
+    "category": "Education",
+    "description": "Bestseller novel with great storyline"
+  },
+  {
+    "id": 5,
+    "name": "Running Shoes",
+    "price": 100.00,
+    "category": "Sports",
+    "description": "Comfortable shoes for running and exercise"
+  }
+]
