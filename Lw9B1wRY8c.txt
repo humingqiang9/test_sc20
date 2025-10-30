@@ -1,0 +1,7 @@
+Value: 40
+Value: 36
+Value: 30
+Value: 24
+Value: 20
+Value: 16
+Value: 12
