@@ -1,1 +1,25 @@
-Nothing to output - the change list contains only a source file (.py) with no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# PowerShell
+D7iF4PcOpw.ps1
+```
