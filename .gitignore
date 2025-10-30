@@ -1,14 +1,8 @@
 ```
 # Compiled and build artifacts
+*.beam
 *.o
 *.obj
-*.out
-max_finder
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Logs and temp files
 *.log
@@ -18,8 +12,4 @@ max_finder
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
