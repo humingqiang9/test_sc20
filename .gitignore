@@ -1,4 +1,4 @@
 ```
-# SQL dump files
-*.sql
+# Compiled and build artifacts
+*.ex
 ```
