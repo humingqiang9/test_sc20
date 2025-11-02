@@ -1,44 +1,23 @@
 ```
-# Database files
-*.db
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Python
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
+# Dependencies
+.crystal/
+.sass-cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python virtual environments
-venv/
-.venv/
-env/
-.ENV
-
-# Build artifacts
-build/
-dist/
-*.egg-info/
 ```
