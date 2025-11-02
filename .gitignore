@@ -1,10 +1,49 @@
 ```
-# R plots and generated images
-Rplots.pdf
-*.png
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
 
-# R build artifacts
-.Rproj.user/
-.Rhistory
-.Rdata
+# Dependencies
+.venv/
+venv/
+node_modules/
+dist/
+build/
+*.egg-info/
+.Python
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.pyc
+*.pyo
+*.pyd
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.nyc_output/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
