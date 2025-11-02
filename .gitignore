@@ -1,1 +1,61 @@
-Nothing should be ignored in this case, as only a Solidity source file (.sol) was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.o
+*.obj
+*.a
+*.dylib
+*.so
+*.framework
+
+# Dependencies
+Pods/
+Carthage/
+build/
+dist/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.pbxuser
+*.mode1v3
+*.perspectivev3
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM/
+```
