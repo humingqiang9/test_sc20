@@ -1,13 +1,10 @@
 ```
-# Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Temporary files
+*.tmp
+*.swp
+*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
@@ -15,30 +12,6 @@ __pycache__/
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.swp
-*~
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# Editor
-.vscode/
-.idea/
-*.swo
-*.swn
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Docker temporary files
+Dockerfile.*
 ```
