@@ -1,73 +1,41 @@
-```
-# Temporary/Generated Dart files
-*.dart
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
 venv/
 .venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-dist/
-build/
-coverage/
-htmlcov/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
 *.log
-*.tmp
-
-# System files
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
 .DS_Store
-Thumbs.db
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# SQLite
+*.db
+*.db-journal
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+```
+
+Wait, let me reconsider. The added files are just Python source files (`create_sqlite_table.py`, `script_eth1tpuj2t.py`), which are source code files. There are no build artifacts, dependency directories, or temporary files in the change list that need to be ignored.
+
+```gitignore
+
 ```
