@@ -1,12 +1,18 @@
 ```
 # Compiled and build artifacts
-*.beam
+*.mex*
 *.o
 *.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
 
 # Dependencies
-ebin/
-deps/
+*.m
+*.mat
+*.fig
 
 # Logs and temp files
 *.log
@@ -17,8 +23,8 @@ deps/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# MATLAB specific
+*.fig
+*.mat
+*.mex*
 ```
