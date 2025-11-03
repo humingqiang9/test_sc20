@@ -1,31 +1,39 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
-*.mod
-*.sum
-
-# Logs and temp files
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
 *.log
-*.tmp
-*.swp
+.terraform.lock.hcl
 
 # Environment
 .env
 .env.local
 *.env.*
 
+# Dependencies
+node_modules/
+
+# Compiled/Build artifacts
+dist/
+build/
+target/
+
+# Logs
+*.log
+
 # Editors
 .vscode/
 .idea/
 
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env/
 ```
