@@ -1,45 +1,28 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.asm
+# System files
+Thumbs.db
+.DS_Store
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
-*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# PowerShell session files
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
 
 # Compressed files
 *.zip
