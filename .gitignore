@@ -1,1 +1,4 @@
-Nothing should be ignored in this case, as the only added file is a source code file (.ex - Elixir module) and there are no build artifacts, dependencies, or temporary files in the changes.
+```toml
+# Configuration files
+config_*.toml
+```
