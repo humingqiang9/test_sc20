@@ -1,0 +1,43 @@
+---
+# Ansible playbook to update all servers
+- name: Update all servers
+  hosts: all
+  become: yes
+  tasks:
+    - name: Update package cache (Ubuntu/Debian)
+      apt:
+        update_cache: yes
+      when: ansible_os_family == "Debian"
+      notify: reboot if needed
+
+    - name: Upgrade packages (Ubuntu/Debian)
+      apt:
+        upgrade: dist
+      when: ansible_os_family == "Debian"
+      notify: reboot if needed
+
+    - name: Update package cache (CentOS/RHEL/Fedora)
+      yum:
+        update_cache: yes
+      when: ansible_os_family == "RedHat"
+      notify: reboot if needed
+
+    - name: Upgrade packages (CentOS/RHEL/Fedora)
+      yum:
+        name: "*"
+        state: latest
+      when: ansible_os_family == "RedHat"
+      notify: reboot if needed
+
+    - name: Update packages (using dnf for newer RedHat derivatives)
+      dnf:
+        name: "*"
+        state: latest
+      when: ansible_os_family == "RedHat" and ansible_distribution_major_version >= "22"
+      notify: reboot if needed
+
+  handlers:
+    - name: reboot if needed
+      reboot:
+        reboot_timeout: 300
+      when: ansible_os_family == "Debian" or ansible_os_family == "RedHat"
