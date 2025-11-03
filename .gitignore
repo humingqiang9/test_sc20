@@ -1,3 +1,7 @@
-(copy_file_task.yml is a YAML configuration file, which is source/config file, so no need to add to .gitignore)
-
-(empty)
+```matlab
+# Compiled MATLAB files
+*.mex*
+*.mat
+*.fig
+*.p
+```
