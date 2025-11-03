@@ -1,5 +1,4 @@
-(person_283249.rb is a source code file, so no .gitignore rules needed)
-
-```ruby
-
+```
+__pycache__/
+*.pyc
 ```
