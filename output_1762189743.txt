@@ -1,0 +1,7 @@
+Rust Match Expression Example Output
+==================================
+
+Active: The system is active and running smoothly.
+Inactive: The system is currently inactive.
+Pending: The system is in pending state, waiting for confirmation.
+Error("Connection timeout"): Error occurred: Connection timeout
