@@ -1,1 +1,34 @@
-Nothing to ignore - the added file 'check_even.ml' is a source code file (.ml extension indicates OCaml source code) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Julia specific
+*.jls
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.dylib
+
+# Dependencies
+.julia/
+__pycache__/
+*.egg-info/
+.Python
+venv/
+.venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+```
