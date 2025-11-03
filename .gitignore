@@ -1,44 +1,58 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.log
+*.tmp
+*.out
+*.bin
+*.obj
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies and build directories
+build/
+dist/
+lib/
+obj/
+
+# Simulation and synthesis tools
+*.pb
+*.jou
+*.log
+*.str
+*.d
+*.cache
+*.catalog
+*.compile
+*.elab
+*.sim
+*.vcd
+*.vpd
+*.fsdb
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Dependencies
-target/
-.cargo/
-Cargo.lock
-
-# Python artifacts
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.venv*/
-.python-version
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*~
+# Coverage and testing
+coverage/
+htmlcov/
+*.gcda
+*.gcno
+*.info
 
 # OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Testing
-.pytest_cache/
-.mypy_cache/
 ```
