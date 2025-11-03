@@ -1,5 +1,6 @@
-(button-style-893742.css is a source file, not a build artifact or temporary file, so no .gitignore rules are needed)
-
-```gitignore
-
+```
+# Compiled and build artifacts
+*.o
+*.ali
+test_math
 ```
