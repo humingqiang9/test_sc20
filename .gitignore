@@ -1,1 +1,12 @@
-Nothing needs to be added to .gitignore for this change list. The added file `list_running_services.ps1` is a PowerShell script file which should be tracked in version control as it appears to be source code.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.asm
+
+# Data files (if they follow a pattern)
+data_*.txt
+
+# Executables
+mem_access
+```
