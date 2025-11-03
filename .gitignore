@@ -1,10 +1,5 @@
 ```
-# Compiled and build artifacts
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-opEuHzvNl8UC.cs
+# GraphQL schema files should not be ignored as they are source code
+# The added .graphql files appear to be source/schema files, not build artifacts
+# No additional ignores needed based on the provided changes
 ```
