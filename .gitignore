@@ -1,1 +1,18 @@
-(todo-list-component-xyz123.jsx is a source file, so nothing needs to be ignored)
+```
+# Compiled and build artifacts
+*.css
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
