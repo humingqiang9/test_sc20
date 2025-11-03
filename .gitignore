@@ -1,30 +1,35 @@
 ```
 # Compiled and build artifacts
-*.mex*
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.a
 *.so
 *.dll
 *.exe
+*.class
 *.out
 
 # Dependencies
-*.m
-*.mat
-*.fig
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# MATLAB specific
-*.fig
-*.mat
-*.mex*
+# Build directories
+dist/
+build/
+target/
 ```
