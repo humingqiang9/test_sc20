@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The file 'ancestor_relations.pl' is a source code file that should be tracked in version control.
+Nothing to output - the added file 'check_even.sh' is a shell script source file and should not be ignored.
