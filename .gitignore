@@ -1,43 +1,27 @@
 ```
-# Generated from file changes
-# Protobuf generated files
-*.pb.go
-*.pb.py
-*.pb.js
-*.pb.ts
-*.pb.dart
-*.pb.php
-*.pb.java
-*.pb.rb
-*.pb.csharp
-*.pb.objc
-*.pb.swift
-
-# Build artifacts
-build/
-dist/
-out/
-target/
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
+.zigmod/
 
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+# Temporary files
 *.tmp
-
-# Logs
+*.swp
 *.log
 
-# OS
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
