@@ -1,4 +1,30 @@
 ```
-# Database dump files
-*.sql
+# R-specific build artifacts
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+
+# Compiled files
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Dependencies
+.Rpackages/
+renv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.Rhistory
+.RData
+.rds_tmp_*
 ```
