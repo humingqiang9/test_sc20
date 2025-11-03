@@ -1,4 +1,43 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+*.hie
+*.dump
+*.prof
+*.aux
+*.log
+*.fdb_latexmk
+*.fls
+*.out
+*.toc
+*.synctex
+*.bbl
+*.blg
+*.brf
+*.run.xml
+# Dependencies
+dist/
+build/
+cabal/
+.cabal-sandbox/
+cabal-dev/
+.cabal/
+stack/
+.stack-work/
+# Logs and temp files
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# Environment
+.env
+.env.local
+*.env.*
 ```
