@@ -1,52 +1,25 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.chi
-*.chs
+# PHP compiled files
+*.php~
 
-# Dependencies
-.stack-work/
-.cabal-sandbox/
-dist/
-dist-newstyle/
-*.cabal.project.local
-cabal.project.local~
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
 
-# Editors
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
-*.swp
-*~
+*.swo
 
-# Haskell-specific
-.hie
-*.dyn_o
-*.dyn_hi
-*.eventlog
-*.prof
-*.v1hi
-*.v2hi
-*.v3hi
-*.v4hi
-*.vchi
-*.vhi
-*.vhi-boot
-*.dyn_o-boot
-*.dyn_hi-boot
-*.hi-boot
-*.chi-boot
-*.chs.h
-*.hsc.h
-*.gcov
-*.lcov
-coverage/
-htmlcov/
-.coverage
+# System files
+.DS_Store
+Thumbs.db
 ```
