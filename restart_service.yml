@@ -1,0 +1,10 @@
+---
+- name: Restart a service
+  hosts: all
+  become: yes
+  tasks:
+    - name: Restart the service
+      ansible.builtin.service:
+        name: "{{ service_name | default('nginx') }}"
+        state: restarted
+        enabled: yes
