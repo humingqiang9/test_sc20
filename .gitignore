@@ -1,44 +1,4 @@
-```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fdb_latexmk
-*.fls
-*.xdv
-*.run.xml
-*.bcf
-*.synctex
-*.synctex(busy)
-*.synctex.gz(busy)
+# Compiled and binary files
+*.fs
 
-# Temporary files
-*.tmp
-*.temp
-*~
-
-# System files
-.DS_Store
-Thumbs.db
-
-# LaTeX editor files
-.auto/
-*.backup
-*.bak
-*.orig
-*.rej
-*.swp
-*.swo
-```
+The file 'ynkrohakvm.fs' appears to be a Forth source file, which is a source code file. However, since .fs files can sometimes be compiled or generated artifacts in certain contexts, I'm adding the general pattern to be safe, though this may need adjustment based on your specific project context.
