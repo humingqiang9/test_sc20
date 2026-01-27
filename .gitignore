@@ -1,4 +1,1 @@
-```
-*.tmp
-temp_filename.txt
-```
+Nothing needs to be added to .gitignore for this change list. The only file added is `updateUser.graphql` which is a source code file and should not be ignored.
