@@ -1,12 +1,9 @@
-```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.cr
 
 # Dependencies
-.venv/
-venv/
-pip-tools/
+.julia/
+julia-*/
 
 # Logs and temp files
 *.log
@@ -21,24 +18,3 @@ pip-tools/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyo
-*.pyd
-*.so
-*.egg-info/
-dist/
-build/
-*.egg
-
-# System files
-.DS_Store
-Thumbs.db
-```
