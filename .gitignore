@@ -1,1 +1,27 @@
-Nothing should be ignored based on the provided file changes. The added file `car_class_random_name.dart` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.beam
+*.app
+*.ez
+ebin/
+_build/
+
+# Dependencies
+.rebar3/
+erl_crash.dump
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
