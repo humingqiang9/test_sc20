@@ -1,8 +1,1 @@
-```
-# Dependency directories
-zig-install/
-zig-linux-x86_64-0.13.0/
-
-# Compressed files
-*.tar.xz
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a single Ruby source file being added without any build artifacts, dependencies, or temporary files.
