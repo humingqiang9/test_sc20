@@ -1,11 +1,9 @@
 ```
-# Compiled and build artifacts
+# Ada compilation artifacts
+*.adb~
+*.ads~
+*.ali
 *.o
 *.obj
-*.asm
-# Logs and temp files
-*.tmp
-# System files
-.DS_Store
-Thumbs.db
+*.exe
 ```
