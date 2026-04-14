@@ -1,6 +1,12 @@
-```
-# Compiled and build artifacts
-*.cr
+# Ruby specific
+*.rb~*
+*.rbc
+**/Gemfile.lock
+.bundle/
+
+# Dependencies
+vendor/bundle/
+.ruby-version
 
 # Logs and temp files
 *.log
@@ -10,21 +16,27 @@
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-```
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build and test artifacts
+.coverage
+coverage/
+.rspec
+test/tmp/
+test/version_tmp/
+
+# Documentation
+doc/api/
+
+# Package manager
+.packages/
