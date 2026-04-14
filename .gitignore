@@ -1,44 +1,4 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fdb_latexmk
-*.fls
-*.xdv
-*.run.xml
-*.bcf
-*.synctex
-*.synctex(busy)
-*.synctex.gz(busy)
-
-# Temporary files
-*.tmp
-*.temp
-*~
-
-# System files
-.DS_Store
-Thumbs.db
-
-# LaTeX editor files
-.auto/
-*.backup
-*.bak
-*.orig
-*.rej
-*.swp
-*.swo
+# Machine learning model files
+*.ml
 ```
