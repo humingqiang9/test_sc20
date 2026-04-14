@@ -1,13 +1,1 @@
-```
-# Temp files
-*.tmp
-*.temp
-tmp.*
-
-# Lua specific
-*.lua~
-
-# System files
-.DS_Store
-Thumbs.db
-```
+Nothing should be ignored in this case, as the added files (`archivo_5606.txt` and `main.go`) are source/config files without any build artifacts, dependencies, or temporary files present in the changes.
