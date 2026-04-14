@@ -1,8 +1,2 @@
-```
-# Configuration and XML files
-*.xml
-
-# Temporary and generated config files
-app-config.xml
-zfwAw3MS3PDh.xml
-```
+# Configuration and local files
+config_*.json
